@@ -14,4 +14,4 @@ const ullPrice = 290;
 console.log(ullPrice);
 
 const responsive = true;
-console.log(typeof responsive);
+console.log(responsive);
